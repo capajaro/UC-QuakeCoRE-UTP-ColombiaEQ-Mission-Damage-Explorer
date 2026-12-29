@@ -1,0 +1,112 @@
+cff-version: 1.2.0
+message: "If you use this explorer or its data, please cite it as below."
+type: dataset
+title: "Damage Explorer for the Database on effects of historical seismic code updates in Colombia"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: CC-BY-4.0
+authors:
+  - family-names: "Pájaro Miranda"
+    given-names: "César Augusto"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0000-0002-0019-789X"
+  - family-names: "Jiang"
+    given-names: "Ke"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0000-0002-3603-112X"
+  - family-names: "Pujol"
+    given-names: "Santiago"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0000-0002-9888-1867"
+  - family-names: "Gonzalez Moreno"
+    given-names: "Lina Maria"
+    affiliation: "Universidad Tecnológica de Pereira"
+    orcid: "https://orcid.org/0009-0008-6203-3007"
+  - family-names: "Rathnayake"
+    given-names: "Jayaweera Bandara"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0000-0001-5800-6163"
+  - family-names: "Saenz Calad"
+    given-names: "Alejandro"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0009-0005-1781-6377"
+  - family-names: "Krieg"
+    given-names: "Samantha"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0009-0009-0231-0786"
+  - family-names: "Rengifo Alzate"
+    given-names: "Juan Jose"
+    affiliation: "University of Canterbury"
+    orcid: "https://orcid.org/0009-0009-9015-804X"
+  - family-names: "Monical"
+    given-names: "Jonathan"
+    affiliation: "Walter P. Moore"
+    orcid: "https://orcid.org/0009-0007-5937-6060"
+  - family-names: "Galé Lamuela"
+    given-names: "David"
+    affiliation: "Universidad Politécnica de Madrid"
+    orcid: "https://orcid.org/0000-0002-3110-0050"
+repository-code: "https://github.com/capajaro/UC-QuakeCoRE-UTP-ColombiaEQ-Mission-Damage-Explorer"
+url: "https://capajaro.github.io/UC-QuakeCoRE-UTP-ColombiaEQ-Mission-Damage-Explorer/"
+keywords:
+  - ShakeMap
+  - OpenQuake
+  - conditioned ground motion
+  - intraslab earthquake
+  - Colombia
+  - Cali
+  - Pereira
+  - building damage
+  - post-earthquake reconnaissance
+# identifiers:                       # TODO: add once minted
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+references:
+  - type: data
+    title: "Earthquake reconnaissance survey in Cali, Colombia"
+    collection-title: "Effects of Historical Seismic-Code Updates in Colombia"
+    publisher:
+      name: "DesignSafe-CI"
+    url: "https://www.designsafe-ci.org/data/browser/projects/PRJ-6592"
+    # doi: "10.17603/ds2-XXXX-XXXX"   # TODO: add once published
+    authors:
+      - family-names: "Jiang"
+        given-names: "K."
+      - family-names: "Krieg"
+        given-names: "S."
+      - family-names: "Pajaro"
+        given-names: "C."
+      - family-names: "Pujol"
+        given-names: "S."
+      - family-names: "Saenz Calad"
+        given-names: "A."
+      - family-names: "Rengifo Alzate"
+        given-names: "J."
+      - family-names: "Monical"
+        given-names: "J."
+      - family-names: "Rathnayake MTG"
+        given-names: "J."
+      - family-names: "Gale-Lamuela"
+        given-names: "D."
+      - family-names: "Gonzalez Moreno"
+        given-names: "L."
+  - type: data
+    title: "Earthquake reconnaissance survey in Pereira, Colombia"
+    collection-title: "Effects of Historical Seismic-Code Updates in Colombia"
+    publisher:
+      name: "DesignSafe-CI"
+    url: "https://www.designsafe-ci.org/data/browser/projects/PRJ-6592"
+    # doi: "10.17603/ds2-XXXX-XXXX"   # TODO: add once published
+    authors:
+      - family-names: "Gonzalez Moreno"
+        given-names: "L."
+  - type: thesis
+    title: "Development of ground motion models for Northern South America – NoSAm GMMs"
+    authors:
+      - family-names: "Pájaro Miranda"
+        given-names: "César Augusto"
+    year: 2024
+    institution:
+      name: "Universidad del Norte"
+    thesis-type: "Doctoral thesis"
+    url: "http://hdl.handle.net/10584/12033"

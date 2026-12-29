@@ -1,0 +1,89 @@
+{
+  "title": "Damage Explorer for the Database on effects of historical seismic code updates in Colombia",
+  "upload_type": "dataset",
+  "description": "<p>Interactive damage explorer accompanying the <em>Database on effects of historical seismic code updates in Colombia</em>. A standalone, offline HTML page for the Chocó Mw 7.4 intraslab earthquake of 10 August 2026 that combines conditioned ShakeMaps (multi-GMM PGA, Sa(0.3, 1, 2 s) and NoSAm PGV), strong-motion station spectra compared with NSR-10 and the 2014 Cali seismic microzonation, and the building surveys of the UC–QuakeCoRE–UTP mission in Cali (208 forms, 623 buildings) and Pereira–Dosquebradas (392 records). Damage statistics are recomputed within a user-selected PGA or PGV window. The survey tables, photos and survey forms are published in the companion DesignSafe project PRJ-6592.</p>",
+  "creators": [
+    {
+      "name": "Pájaro Miranda, César Augusto",
+      "affiliation": "University of Canterbury",
+      "orcid": "0000-0002-0019-789X"
+    },
+    {
+      "name": "Jiang, Ke",
+      "affiliation": "University of Canterbury",
+      "orcid": "0000-0002-3603-112X"
+    },
+    {
+      "name": "Pujol, Santiago",
+      "affiliation": "University of Canterbury",
+      "orcid": "0000-0002-9888-1867"
+    },
+    {
+      "name": "Gonzalez Moreno, Lina Maria",
+      "affiliation": "Universidad Tecnológica de Pereira",
+      "orcid": "0009-0008-6203-3007"
+    },
+    {
+      "name": "Rathnayake, Jayaweera Bandara",
+      "affiliation": "University of Canterbury",
+      "orcid": "0000-0001-5800-6163"
+    },
+    {
+      "name": "Saenz Calad, Alejandro",
+      "affiliation": "University of Canterbury",
+      "orcid": "0009-0005-1781-6377"
+    },
+    {
+      "name": "Krieg, Samantha",
+      "affiliation": "University of Canterbury",
+      "orcid": "0009-0009-0231-0786"
+    },
+    {
+      "name": "Rengifo Alzate, Juan Jose",
+      "affiliation": "University of Canterbury",
+      "orcid": "0009-0009-9015-804X"
+    },
+    {
+      "name": "Monical, Jonathan",
+      "affiliation": "Walter P. Moore",
+      "orcid": "0009-0007-5937-6060"
+    },
+    {
+      "name": "Galé Lamuela, David",
+      "affiliation": "Universidad Politécnica de Madrid",
+      "orcid": "0000-0002-3110-0050"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ShakeMap",
+    "OpenQuake",
+    "conditioned ground motion",
+    "intraslab earthquake",
+    "Colombia",
+    "Cali",
+    "Pereira",
+    "building damage",
+    "post-earthquake reconnaissance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "http://hdl.handle.net/10584/12033",
+      "relation": "references",
+      "scheme": "handle",
+      "resource_type": "publication-thesis"
+    },
+    {
+      "identifier": "https://github.com/capajaro/UC-QuakeCoRE-UTP-ColombiaEQ-Mission-Damage-Explorer",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.designsafe-ci.org/data/browser/projects/PRJ-6592",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    }
+  ],
+  "publication_date": "2026-12-29"
+}
